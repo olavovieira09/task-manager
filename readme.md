@@ -76,13 +76,13 @@ The application allows users to add, complete, and delete tasks through a simple
 ```text
 task-manager/
 ├── index.html
-├── README.md
+├── readme.md
 └── assets/
     ├── css/
     │   └── style.css
-    ├── js/
+    ├── javascript/
     │   └── script.js
-    └── images/
+    └── img/
 ```
 
 ## 👨‍💻 Author
