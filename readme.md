@@ -1,6 +1,6 @@
 # Task Manager
 
-![Task Manager](assets/images/task-manager.png)
+![Task Manager](assets/img/task-manager.png)
 <div align="center">
   <img src="assets/images/task-manager.png" width="600">
 </div>
